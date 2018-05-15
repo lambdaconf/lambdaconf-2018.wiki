@@ -15,7 +15,7 @@ PureScript Conf 2018 is a one-day conference in Boulder, Colorado, held at the U
 
  * 8:30 AM — Coffee & introductions
  * 12:00 PM — Pizza lunch
- * 2:00 PM — Workshop: TDD Code Katas in PureScript by Zachary Overhulser
+ * 2:00 PM — Workshop: TDD Code Katas in PureScript by Zachary Overhulser (Please, install PureScript)
  * 5:00 PM — Conference ends
 
 ### Registration
