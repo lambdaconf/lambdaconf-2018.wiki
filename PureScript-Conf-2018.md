@@ -9,7 +9,7 @@ PureScript Conf 2018 is a community-run mini-conference co-located with LambdaCo
 
 ### Details
 
-PureScript Conf 2018 is a one-day conference in Boulder, Colorado, held at the University of Colorado Boulder, on June 6th, from 9:00 AM to 5:00 PM, at the Wolf Law Building.
+PureScript Conf 2018 is a one-day, single-track conference in Boulder, Colorado, held at the University of Colorado Boulder, on June 6th, from 9:00 AM to 5:00 PM, at the Wolf Law Building.
 
 ### Schedule
 
