@@ -13,9 +13,23 @@ PureScript Conf 2018 is a one-day, single-track conference in Boulder, Colorado,
 
 ### Schedule
 
+Speakers can choose to use a 30-minute slot or a 60-minute slot. 30-minute talks will scheduled from 9:30am - noon, and 60-minute talks from 1pm - 5pm.
+
  * 8:30 AM — Coffee & introductions
+
+ * 9:30 AM — 
+ * 10:00 AM — 
+ * 10:30 AM — 
+ * 11:00 AM — 
+ * 11:30 AM — 
+
  * 12:00 PM — Pizza lunch
- * 2:00 PM — Workshop: TDD Code Katas in PureScript by Zachary Overhulser (Please, install PureScript)
+
+ * 1:00 PM — 
+ * 2:00 PM — Workshop: TDD Code Katas in PureScript by Zachary Overhulser. Have PureScript installed to participate. (Zachary, did you want more than 1 hour? If so, just take the following slot as well.)
+ * 3:00 AM — 
+ * 4:00 AM — 
+
  * 5:00 PM — Conference ends
 
 ### Registration
