@@ -20,8 +20,8 @@ Speakers can choose to use a 30-minute slot or a 60-minute slot. 30-minute talks
  * 9:30 AM — 
  * 10:00 AM — 
  * 10:30 AM — 
- * 11:00 AM — 
- * 11:30 AM — 
+ * 11:00 AM — Some Context for Pure FP Concepts and Style, a Retrospective, by Alex Berg.
+ * 11:30 AM — TEA and SPA, a Retrospective, by Alex Berg.
 
  * 12:00 PM — Pizza lunch
 
