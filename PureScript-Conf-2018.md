@@ -18,8 +18,7 @@ Speakers can choose to use a 30-minute slot or a 60-minute slot. 30-minute talks
  * 8:30 AM — Coffee & introductions
 
  * 9:30 AM — 
- * 10:00 AM — 
- * 10:30 AM — 
+ * 10:00 AM — Higher Kinded Types by Example - Beginner/Intermediate tour of some commonly used data types (from Maybe to Aff), with an emphasis on `do` notation - @johnmendonca (I felt like I needed a full hour, and that intro material should be near the beginning.  Very open to rescheduling and refinement!)
  * 11:00 AM — Some Context for Pure FP Concepts and Style, a Retrospective, by Alex Berg.
  * 11:30 AM — TEA and SPA, a Retrospective, by Alex Berg.
 
