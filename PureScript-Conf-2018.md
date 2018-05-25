@@ -28,7 +28,7 @@ Speakers can choose to use a 30-minute slot or a 60-minute slot. 30-minute talks
  * 1:00 PM — 
  * 2:00 PM — Workshop: TDD Code Katas in PureScript by Zachary Overhulser. Have PureScript installed to participate. (Zachary, did you want more than 1 hour? If so, just take the following slot as well.)
  * 3:00 AM — 
- * 4:00 AM — 
+ * 4:00 AM — PureScript Open Hackathon
 
  * 5:00 PM — Conference ends
 
