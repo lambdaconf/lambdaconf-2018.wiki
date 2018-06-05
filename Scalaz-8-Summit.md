@@ -17,6 +17,7 @@ The day consists of mostly Scalaz 8 hacking projects driven by community partici
  * 8:30 AM — Coffee & introductions
  * 9:00 AM — Summit begins
  * 12:00 PM — Pizza lunch
+ * 13:00 AM (?) — [Leibniz](https://github.com/lambdaconf/lambdaconf-2018/wiki/Leibniz-Talk)
  * 5:00 PM — Summit ends
 
 ### Registration
