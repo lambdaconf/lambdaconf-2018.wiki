@@ -2,9 +2,9 @@ All the awesome things in [alexknvl/leibniz](https://github.com/alexknvl/leibniz
 
 ## Rough structure
 
-* Type inhabitance.
+* Type inhabitation.
   + Void.
-  + Inhabitance.
+  + Inhabitation.
   + Mere-propositions and bracket types.
 * Type equality and subtyping
   + Type equality, inequality, subtyping, and strict subtyping.
