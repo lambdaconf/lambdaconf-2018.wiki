@@ -18,7 +18,8 @@ Speakers can choose to use a 30-minute slot or a 60-minute slot. 30-minute talks
  * 8:30 AM — Coffee & introductions
 
  * 9:30 AM — The Road To Ocelot, by Forest Toney
- * 10:30 AM — Interactive Testing w/Flare and Halogen, by Jonathan Curran (this is probably ~10-15 mins, happy to share this slot with another short talk)
+ * 10:30 AM — Interactive Testing w/Flare and Halogen, by Jonathan Curran
+   * (this is ~10-15 minutes, happy to share this slot with another short talk)
  * 11:00 AM — Some Context for Pure FP Concepts and Style, a Retrospective, by Alex Berg.
  * 11:30 AM — TEA and SPA, a Retrospective, by Alex Berg.
 
