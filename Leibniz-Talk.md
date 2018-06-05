@@ -9,7 +9,7 @@ All the awesome things in [alexknvl/leibniz](https://github.com/alexknvl/leibniz
 * Type equality and subtyping
   + Type equality, inequality, subtyping, and strict subtyping.
   + Variance and parametricity of type constructors.
-  + `Liskov2` - bounded substitution using existential types.
+  + `As2` - `As` using existential types.
 * ∀ and ∃
   + Universal and existential quantification.
   + Σ and Π types (sort of).
