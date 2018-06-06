@@ -1,4 +1,4 @@
-All the awesome things in [alexknvl/leibniz](https://github.com/alexknvl/leibniz/). I'll try to explain as much
+All the awesome things in [alexknvl/leibniz](https://github.com/alexknvl/leibniz/).
 
 ## Rough structure
 
